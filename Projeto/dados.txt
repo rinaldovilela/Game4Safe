@@ -1,0 +1,5 @@
+Projeto: Proteção Infantil - Plataforma de Monitoramento Inteligente + Gamificação
+Versão: Planejamento 1.0
+Data: [inserir data]
+Responsáveis: [nomes da equipe]
+Objetivo: Desenvolvimento de MVP de aplicativo para combate à adultização infantil, unindo monitoramento inteligente com IA, gamificação e comunidade para pais.
